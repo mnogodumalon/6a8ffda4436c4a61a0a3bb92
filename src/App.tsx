@@ -9,6 +9,10 @@ import { Layout } from '@/components/Layout';
 import DashboardReady from '@/pages/DashboardReady';
 import PublicPagesAdmin from '@/pages/PublicPagesAdmin';
 // <custom:imports>
+const IntentWerkzeugAusgebenPage = lazy(() => import('@/pages/intents/WerkzeugAusgebenPage'));
+import { DashboardSkeleton } from '@/components/DashboardStates';
+const IntentWerkzeugZurueckgabenPage = lazy(() => import('@/pages/intents/WerkzeugZurueckgabenPage'));
+const IntentWartungErfassenPage = lazy(() => import('@/pages/intents/WartungErfassenPage'));
 // </custom:imports>
 
 // Lazy: public pages live outside <Layout> and only load on /#/public/:slug —
@@ -75,6 +79,9 @@ export default function App() {
                 <Route index element={<DashboardReady />} />
                 <Route path="verwaltung/oeffentliche-seiten" element={<PublicPagesAdmin />} />
                 {/* <custom:routes> */}
+                <Route path="intents/werkzeug-ausgeben" element={<Suspense fallback={<DashboardSkeleton />}><IntentWerkzeugAusgebenPage /></Suspense>} />
+                <Route path="intents/werkzeug-zurueckgeben" element={<Suspense fallback={<DashboardSkeleton />}><IntentWerkzeugZurueckgabenPage /></Suspense>} />
+                <Route path="intents/wartung-erfassen" element={<Suspense fallback={<DashboardSkeleton />}><IntentWartungErfassenPage /></Suspense>} />
                 {/* </custom:routes> */}
                 {/* An unknown hash (a bookmark from before a rebuild renamed the
                     flows, a mistyped link) must not be a blank page. */}

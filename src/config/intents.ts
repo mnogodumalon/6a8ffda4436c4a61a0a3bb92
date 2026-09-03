@@ -20,6 +20,7 @@
 import type { ComponentType } from 'react';
 
 // <custom:intent-imports>
+import { IconTool, IconArrowBack, IconToolsOff } from '@tabler/icons-react';
 // </custom:intent-imports>
 
 export interface IntentLink {
@@ -42,6 +43,9 @@ export interface IntentLink {
 
 export const INTENTS: IntentLink[] = [
   // <custom:intents>
+  { path: '/intents/werkzeug-ausgeben', label: { de: 'Werkzeug ausgeben', en: 'Issue tool' }, icon: IconTool, description: 'Werkzeug an einen Mitarbeiter ausgeben und Zuweisung anlegen' },
+  { path: '/intents/werkzeug-zurueckgeben', label: { de: 'Werkzeug zurückgeben', en: 'Return tool' }, icon: IconArrowBack, description: 'Ausgabe abschließen, Rückgabezustand erfassen und Werkzeug freigeben' },
+  { path: '/intents/wartung-erfassen', label: { de: 'Wartung erfassen', en: 'Log maintenance' }, icon: IconToolsOff, description: 'Wartungsprotokoll für ein Werkzeug anlegen und nächste Wartung planen' },
   // </custom:intents>
 ];
 
@@ -52,4 +56,4 @@ export const INTENTS: IntentLink[] = [
  * purpose — a scaffold update resets it to false (self-healing if Phase 2
  * never ran).
  */
-export const INTENTS_PENDING = true;
+export const INTENTS_PENDING = false;
