@@ -1,0 +1,28 @@
+{
+  "entities": {
+    "Mitarbeiterverwaltung": {
+      "placeholders_set": 6,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine HR-Stammdaten ohne berechnete Werte oder Preis-Beziehungen. Keine Number-Felder, keine berechenbaren Posten oder Aggregate."
+    },
+    "Werkzeugverwaltung": {
+      "placeholders_set": 10,
+      "defaults_keys": ["status", "anschaffungsdatum"],
+      "computed_keys": [],
+      "reason": "Werkzeug-Stammdaten mit statischen Lookups (Status, Kategorie). Kein Preis-Target bei Applookups, keine berechneten Mengen oder Aggregate. Status wird auf 'verfügbar' (Neuwerkzeug-Default) vorbelegt, Anschaffungsdatum auf heute."
+    },
+    "Werkzeugzuweisung": {
+      "placeholders_set": 7,
+      "defaults_keys": ["ausgabedatum", "zustand_ausgabe"],
+      "computed_keys": ["_zuweisung_dauer_tage"],
+      "reason": "Datumspaar (Ausgabedatum/Rückgabedatum) mit berechenbarer Dauer als virtuelle Anzeige im Aggregat. Kein Backend-Feld für 'Ausleih-Dauer' vorhanden, daher unter '_zuweisung_dauer_tage' als Computed. Werkzeug-Applookup hat kein Preis-Target (reine Inventar-Entity), daher keine Gesamtkosten-Berechnung. Ausgabedatum wird auf heute, Zustand auf 'Neuwertig' vorbelegt."
+    },
+    "Wartungsprotokoll": {
+      "placeholders_set": 8,
+      "defaults_keys": ["wartungsdatum", "naechste_wartung"],
+      "computed_keys": [],
+      "reason": "Wartungs-Einzelbuchung mit manuell erfasstem Kosten-Posten. Kein Datumspaar für Dauer (wartungsdatum = Point-in-Time, naechste_wartung = nächster Termin, keine Intervall-Berechnung). Kosten ist kein Aggregat, sondern ein Einzelbetrag ohne Multiplikator im selben Formular. Wartungsdatum wird auf heute, nächste Wartung auf heute+90 Tage (typischer Wartungs-Intervall) vorbelegt."
+    }
+  }
+}

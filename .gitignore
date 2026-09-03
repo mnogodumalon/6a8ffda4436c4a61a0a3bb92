@@ -1,0 +1,6 @@
+dist/
+node_modules/
+.intents-staging/
+.intents-quarantine/
+.check-staging.*
+.check-vsql.*

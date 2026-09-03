@@ -1,0 +1,33 @@
+{
+  "pages": {
+    "en": {
+      "Aktuell keine Werkzeuge ausgeliehen.": "No tools currently on loan.",
+      "Aktuelle Ausleihen": "Current Loans",
+      "Ausgegeben": "Issued",
+      "Defekt": "Defective",
+      "Details ansehen": "View details",
+      "Erstes Werkzeug anlegen": "Create First Tool",
+      "In Wartung": "In Maintenance",
+      "Kategorie": "Category",
+      "Lege das erste Werkzeug an und starte die Verwaltung.": "Create the first tool and start managing.",
+      "Noch keine Werkzeuge": "No tools yet",
+      "Noch keine Werkzeuge erfasst — lege jetzt das erste an.": "No tools recorded yet — create the first one now.",
+      "Status geändert zu {0}": "Status changed to {0}",
+      "Unbenanntes Werkzeug": "Unnamed Tool",
+      "Verfügbar": "Available",
+      "Werkzeug": "Tool",
+      "Werkzeug ausgeben": "Issue Tool",
+      "Werkzeug zurückgegeben": "Tool returned",
+      "Werkzeuge nach Kategorie": "Tools by Category",
+      "Zurückgeben": "Return",
+      "seit": "since",
+      "{0} Werkzeuge ausgegeben an {1}.": "{0} tools issued to {1}.",
+      "{0} Werkzeuge verfügbar, alles im Griff.": "{0} tools available, everything under control.",
+      "{0} — Wartung überfällig.": "{0} — maintenance overdue.",
+      "— Wartung überfällig.": "— maintenance overdue.",
+      "— als defekt markiert.": "— marked as defective.",
+      "— defekt oder Wartung überfällig.": "— defective or maintenance overdue."
+    }
+  },
+  "v": 1
+}

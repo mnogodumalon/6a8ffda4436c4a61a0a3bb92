@@ -1,0 +1,41 @@
+{
+  "MitarbeiterverwaltungDialog.tsx": {
+    "vorname": "z. B. Max",
+    "nachname": "z. B. Müller",
+    "personalnummer": "z. B. MA-2026-001",
+    "abteilung": "z. B. Werkstatt",
+    "email": "max@beispiel.de",
+    "telefon": "z. B. +49 123 456789"
+  },
+  "WerkzeugverwaltungDialog.tsx": {
+    "seriennummer": "z. B. SN-123456",
+    "anschaffungsdatum": "Wann wurde es erworben?",
+    "status": "Status wählen",
+    "standort": "z. B. Lagerraum 3",
+    "bemerkungen_werkzeug": "Besonderheiten, Verschleiß, Wartungshinweise...",
+    "werkzeugname": "z. B. Bohrmaschine",
+    "werkzeugnummer": "z. B. WZ-2024-042",
+    "kategorie": "Werkzeugtyp wählen",
+    "hersteller": "z. B. Bosch",
+    "modell": "z. B. PSB 750 RCE"
+  },
+  "WerkzeugzuweisungDialog.tsx": {
+    "werkzeug": "Werkzeug auswählen",
+    "mitarbeiter": "Mitarbeiter auswählen",
+    "ausgabedatum": "Wann wird es ausgegeben?",
+    "zustand_ausgabe": "Zustand bei Ausgabe wählen",
+    "rueckgabedatum": "Wann wird es zurückgegeben?",
+    "zustand_rueckgabe": "Zustand bei Rückgabe wählen",
+    "bemerkungen_zuweisung": "Spezielle Anweisungen, Sicherheitshinweise..."
+  },
+  "WartungsprotokollDialog.tsx": {
+    "werkzeug_wartung": "Zu wartendes Werkzeug wählen",
+    "wartungsart": "Wartungsart wählen",
+    "wartungsdatum": "Wann war die Wartung?",
+    "pruefer": "Prüfer/Techniker wählen",
+    "kosten": "z. B. 45,50",
+    "naechste_wartung": "Nächste Wartung fällig am?",
+    "befund": "Inspektionsergebnis, Fehler, Reparaturen durchgeführt...",
+    "bemerkungen_wartung": "Zusätzliche Notizen, Teile bestellt..."
+  }
+}
